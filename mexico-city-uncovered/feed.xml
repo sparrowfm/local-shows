@@ -28,8 +28,22 @@
       <itunes:author>Made with Attune</itunes:author>
       <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep01.mp3" length="2832971" type="audio/mpeg"/>
       <guid isPermaLink="false">mexico-city-uncovered-1</guid>
-      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:02:00 +0000</pubDate>
       <itunes:duration>00:01:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Nochebuena: The Magic of Christmas in Mexico</title>
+      <description>Explore the rich traditions of Christmas in Mexico, from the ancient posadas to the vibrant poinsettias, as the holiday magic comes alive in the bustling streets of Mexico City.</description>
+      <content:encoded>Explore the rich traditions of Christmas in Mexico, from the ancient posadas to the vibrant poinsettias, as the holiday magic comes alive in the bustling streets of Mexico City.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep02.mp3" length="3631273" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-2</guid>
+      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <itunes:duration>00:01:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
