@@ -21,57 +21,29 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>The hotel elevator that stops at a floor the building doesn&apos;t have</title>
-      <description>In &apos;Elevator Echoes,&apos; Amara, a graphic designer, discovers a terrifying secret hidden in the elevators of her office building. As she investigates, the 15th floor vanishes, leaving only a shadowy prison of mirrors and endless corridors. Join us as The Hazard Line reveals the uncanny within the mundane.</description>
-      <content:encoded>In &apos;Elevator Echoes,&apos; Amara, a graphic designer, discovers a terrifying secret hidden in the elevators of her office building. As she investigates, the 15th floor vanishes, leaving only a shadowy prison of mirrors and endless corridors. Join us as The Hazard Line reveals the uncanny within the mundane.</content:encoded>
+      <title>The Hazard Line</title>
+      <description>A traveler in a hotel elevator faces the unknown as the thirteenth floor is more than it seems in this eerie and suspenseful tale.</description>
+      <content:encoded>A traveler in a hotel elevator faces the unknown as the thirteenth floor is more than it seems in this eerie and suspenseful tale.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep01.mp3" length="4744716" type="audio/mpeg"/>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep01.mp3" length="4498119" type="audio/mpeg"/>
       <guid isPermaLink="false">hazard-line-1</guid>
-      <pubDate>Wed, 23 Dec 2026 08:04:00 +0000</pubDate>
-      <itunes:duration>00:02:28</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The airport moving walkway that gets longer every time you look back</title>
-      <description>In The Hazard Line, the mundane can turn into a terrifying nightmare. This episode explores the growing escalator in an airport, as its lengthening becomes a haunting symbol of something sinister lurking in the shadows.</description>
-      <content:encoded>In The Hazard Line, the mundane can turn into a terrifying nightmare. This episode explores the growing escalator in an airport, as its lengthening becomes a haunting symbol of something sinister lurking in the shadows.</content:encoded>
-      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
-      <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep02.mp3" length="4973758" type="audio/mpeg"/>
-      <guid isPermaLink="false">hazard-line-2</guid>
-      <pubDate>Wed, 23 Dec 2026 08:03:00 +0000</pubDate>
-      <itunes:duration>00:02:35</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The office break room microwave that always says one minute more</title>
-      <description>In the office break room, the microwave always says one minute more, hinting at a sinister truth. On The Hazard Line, everyday places hide terrifying secrets. Until next time, in the office break room, the microwave always says one minute more.</description>
-      <content:encoded>In the office break room, the microwave always says one minute more, hinting at a sinister truth. On The Hazard Line, everyday places hide terrifying secrets. Until next time, in the office break room, the microwave always says one minute more.</content:encoded>
-      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
-      <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep03.mp3" length="5638313" type="audio/mpeg"/>
-      <guid isPermaLink="false">hazard-line-3</guid>
       <pubDate>Wed, 23 Dec 2026 08:02:00 +0000</pubDate>
-      <itunes:duration>00:02:56</itunes:duration>
+      <itunes:duration>00:04:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>The 24-hour pharmacy where the line never moves but the people in it change</title>
-      <description>In the quiet moments of a 24-hour pharmacy, Amira, a pharmacist, notices a disturbing pattern in the line at the counter. As night falls, the line never moves, but the people in it change. The Hazard Line explores the mundane horror of the everyday.</description>
-      <content:encoded>In the quiet moments of a 24-hour pharmacy, Amira, a pharmacist, notices a disturbing pattern in the line at the counter. As night falls, the line never moves, but the people in it change. The Hazard Line explores the mundane horror of the everyday.</content:encoded>
+      <title>The Hazard Line</title>
+      <description>In &apos;The Hazard Line&apos;, a man faces the relentless march of time and memory as he moves through the airport&apos;s moving walkway, seeking a new beginning. His journey is a poignant exploration of loss, regret, and the human desire for escape.</description>
+      <content:encoded>In &apos;The Hazard Line&apos;, a man faces the relentless march of time and memory as he moves through the airport&apos;s moving walkway, seeking a new beginning. His journey is a poignant exploration of loss, regret, and the human desire for escape.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep04.mp3" length="6220112" type="audio/mpeg"/>
-      <guid isPermaLink="false">hazard-line-4</guid>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep02.mp3" length="4103148" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-2</guid>
       <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
-      <itunes:duration>00:03:14</itunes:duration>
+      <itunes:duration>00:04:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
