@@ -1,1 +1,49 @@
-<!doctype html><title>Local shows</title><h1>Podcasts made with Attune</h1><ul><li><a href="mexico-city-uncovered.xml">Mexico City Uncovered</a></li><li><a href="feathered-serpent-key.xml">The Feathered Serpent Key</a></li><li><a href="hazard-line.xml">The Hazard Line</a></li></ul>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local Shows</title>
+<style>
+body{margin:0;font-family:-apple-system,system-ui,Inter,sans-serif;background:#f6f5f2;color:#1d1d1f}
+main{max-width:720px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:28px;margin:0 0 6px}
+.sub{color:#666;margin:0 0 28px}
+.show{background:#fff;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.08);padding:18px;margin-bottom:20px;display:flex;gap:18px}
+.show img{width:120px;height:120px;border-radius:10px;flex-shrink:0}
+h2{font-size:19px;margin:2px 0 6px}
+p{margin:0 0 12px;font-size:14px;line-height:1.45;color:#444}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns a,.btns button{font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;border:0;background:#4ECDC4;color:#063b38;text-decoration:none;cursor:pointer;font-weight:600}
+.btns button{background:#e8e8e8;color:#333}
+.note{font-size:13px;color:#777;margin-top:28px;line-height:1.5}
+@media(max-width:520px){.show{flex-direction:column}.show img{width:100%;height:auto}}
+</style></head><body><main>
+<h1>Local Shows</h1>
+<p class="sub">Three podcasts made with Attune. Tap your podcast app to subscribe.</p>
+<div id="shows"></div>
+<p class="note">On your phone, tap the button for your app. Other apps: tap <b>Copy feed link</b>, then add it in your app (usually “Add by URL” or “Add podcast by RSS”). Spotify and YouTube Music can't add feeds by link.</p>
+</main>
+<script>
+const base='sparrowfm.github.io/local-shows/';
+const shows=[
+ ['mexico-city-uncovered','Mexico City Uncovered','Hidden gems and the stories behind the sights, across 17 short episodes on the city\'s neighborhoods and landmarks.'],
+ ['feathered-serpent-key','The Feathered Serpent Key','A seven-chapter family mystery. Two sisters follow clues hidden around Mexico City, with a man in a grey hat on the same trail.'],
+ ['hazard-line','The Hazard Line','A quiet anthology of uncanny stories set in ordinary places, each ending with a twist.']];
+const apps=[
+ ['Apple Podcasts',u=>'podcast://'+u],
+ ['Overcast',u=>'overcast://x-callback-url/add?url='+encodeURIComponent('https://'+u)],
+ ['Pocket Casts',u=>'pktc://subscribe/'+u],
+ ['Downcast',u=>'downcast://'+u],
+ ['Castro',u=>'castros://subscribe/'+u],
+ ['Podcast Addict',u=>'podcastaddict://'+u],
+ ['AntennaPod',u=>'https://antennapod.org/deeplink/subscribe?url='+encodeURIComponent('https://'+u)]];
+const el=document.getElementById('shows');
+for(const [slug,title,desc] of shows){
+ const u=base+slug+'.xml', d=document.createElement('div'); d.className='show';
+ d.innerHTML=`<img src="${slug}/cover.jpg" alt=""><div><h2>${title}</h2><p>${desc}</p><div class="btns">`+
+  apps.map(([n,f])=>`<a href="${f(u)}">${n}</a>`).join('')+
+  `<button data-u="https://${u}">Copy feed link</button></div></div>`;
+ el.appendChild(d);
+}
+el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ navigator.clipboard.writeText(b.dataset.u).then(()=>{b.textContent='Copied!';setTimeout(()=>b.textContent='Copy feed link',1500)});});
+</script></body></html>
