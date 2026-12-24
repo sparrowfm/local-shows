@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>The Hazard Line</title>
+    <description>Explore the unexpected in &quot;The Hazard Line,&quot; an episodic horror anthology where the uncanny lurks in the ordinary. Join us for quiet, slow-burning tales that find terror in everyday places without a drop of gore.</description>
+    <copyright>© 2026 Made with Attune</copyright>
+    <link>https://sparrowfm.github.io/local-shows/</link>
+    <language>en</language>
+    <itunes:author>Made with Attune</itunes:author>
+    <itunes:owner>
+      <itunes:name>Made with Attune</itunes:name>
+    </itunes:owner>
+    <image><url>https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg</url><title>The Hazard Line</title><link>https://sparrowfm.github.io/local-shows/</link></image>
+    <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+    <itunes:category text="Fiction">
+      <itunes:category text="Drama"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>The hotel elevator that sometimes stops at a floor the building doesn&apos;t have</title>
+      <description>A traveler in a hotel elevator faces the unknown as the thirteenth floor is more than it seems in this eerie and suspenseful tale.</description>
+      <content:encoded>A traveler in a hotel elevator faces the unknown as the thirteenth floor is more than it seems in this eerie and suspenseful tale.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep01.mp3" length="4498119" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-1</guid>
+      <pubDate>Thu, 24 Dec 2026 12:08:00 +0000</pubDate>
+      <itunes:duration>00:04:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The airport moving walkway that gets longer every time you look back</title>
+      <description>In &apos;The Hazard Line&apos;, a man faces the relentless march of time and memory as he moves through the airport&apos;s moving walkway, seeking a new beginning. His journey is a poignant exploration of loss, regret, and the human desire for escape.</description>
+      <content:encoded>In &apos;The Hazard Line&apos;, a man faces the relentless march of time and memory as he moves through the airport&apos;s moving walkway, seeking a new beginning. His journey is a poignant exploration of loss, regret, and the human desire for escape.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep02.mp3" length="4103148" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:07:00 +0000</pubDate>
+      <itunes:duration>00:04:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The supermarket self-checkout that thanks her by a name she never told it</title>
+      <description>Amara, a mother struggling to make ends meet, discovers a troubling mystery in a quiet supermarket. As she investigates, the line between reality and paranoia begins to blur.</description>
+      <content:encoded>Amara, a mother struggling to make ends meet, discovers a troubling mystery in a quiet supermarket. As she investigates, the line between reality and paranoia begins to blur.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep03.mp3" length="4397391" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-3</guid>
+      <pubDate>Thu, 24 Dec 2026 12:06:00 +0000</pubDate>
+      <itunes:duration>00:04:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The parking garage level where every car is the same make, model and color as his</title>
+      <description>In the quiet of a three forty-seven morning, Amir discovers the uncanny truth about his daily routine in this eerie and suspenseful podcast episode.</description>
+      <content:encoded>In the quiet of a three forty-seven morning, Amir discovers the uncanny truth about his daily routine in this eerie and suspenseful podcast episode.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep04.mp3" length="4944082" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-4</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:00 +0000</pubDate>
+      <itunes:duration>00:05:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The grocery store at closing time where the intercom pages a customer to aisle 14, but the store has 12 aisles</title>
+      <description>In &apos;The Hazard Line,&apos; a new employee at a grocery store discovers a troubling mystery on her first night, facing the strange and unsettling reality of the place.</description>
+      <content:encoded>In &apos;The Hazard Line,&apos; a new employee at a grocery store discovers a troubling mystery on her first night, facing the strange and unsettling reality of the place.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep05.mp3" length="4666139" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-5</guid>
+      <pubDate>Thu, 24 Dec 2026 12:04:00 +0000</pubDate>
+      <itunes:duration>00:04:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The night bus whose last stop isn&apos;t on any map</title>
+      <description>Explore the eerie world of The Hazard Line, where a bus ride turns into a nightmare of memory loss and an unsettling journey into the unknown. In the dead of night, Lila&apos;s routine is disrupted when the bus she&apos;s waiting for behaves in ways that defy explanation. Will she find a way back to reality, or is she part of a chilling mystery that no one will remember?</description>
+      <content:encoded>Explore the eerie world of The Hazard Line, where a bus ride turns into a nightmare of memory loss and an unsettling journey into the unknown. In the dead of night, Lila&apos;s routine is disrupted when the bus she&apos;s waiting for behaves in ways that defy explanation. Will she find a way back to reality, or is she part of a chilling mystery that no one will remember?</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep06.mp3" length="3698563" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-6</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:00 +0000</pubDate>
+      <itunes:duration>00:03:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The office break room microwave that always says one minute more</title>
+      <description>In the quiet of a break room just before two in the morning, a woman&apos;s routine is disrupted, leading her to question the passage of time and her place in the ever-changing office environment. An exploration of the unspoken rules and the unending wait.</description>
+      <content:encoded>In the quiet of a break room just before two in the morning, a woman&apos;s routine is disrupted, leading her to question the passage of time and her place in the ever-changing office environment. An exploration of the unspoken rules and the unending wait.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep07.mp3" length="4829561" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-7</guid>
+      <pubDate>Thu, 24 Dec 2026 12:02:00 +0000</pubDate>
+      <itunes:duration>00:05:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The 24-hour pharmacy where the line never moves but the people in it change</title>
+      <description>In the stillness of a midnight pharmacy, a woman named Lila seeks her nightly dose, unaware of the shifting line and the ominous destiny that awaits her.</description>
+      <content:encoded>In the stillness of a midnight pharmacy, a woman named Lila seeks her nightly dose, unaware of the shifting line and the ominous destiny that awaits her.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep08.mp3" length="4505643" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-8</guid>
+      <pubDate>Thu, 24 Dec 2026 12:01:00 +0000</pubDate>
+      <itunes:duration>00:04:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

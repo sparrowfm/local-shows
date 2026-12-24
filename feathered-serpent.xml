@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>The Feathered Serpent Key</title>
+    <description>Embark on a thrilling family mystery in Mexico City with &quot;The Feathered Serpent Key.&quot; Follow sisters Vera and Nina as they uncover clues hidden in real city locations, aided by their new friend Lupita, while a mysterious man in a grey hat follows the same trail, in this engaging seven-chapter adventure.</description>
+    <copyright>© 2026 Made with Attune</copyright>
+    <link>https://sparrowfm.github.io/local-shows/</link>
+    <language>en</language>
+    <itunes:author>Made with Attune</itunes:author>
+    <itunes:owner>
+      <itunes:name>Made with Attune</itunes:name>
+    </itunes:owner>
+    <image><url>https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg</url><title>The Feathered Serpent Key</title><link>https://sparrowfm.github.io/local-shows/</link></image>
+    <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Stories for Kids"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>The Key in the Planter</title>
+      <description>Vera and Nina, on their first night in Mexico City, find a mysterious key in Parque México, leading them on a thrilling adventure. As they decipher the clues, they encounter a mysterious man in a grey hat who seems to be following them. Their journey is full of excitement, history, and the magic of Christmas Eve in Mexico City.</description>
+      <content:encoded>Vera and Nina, on their first night in Mexico City, find a mysterious key in Parque México, leading them on a thrilling adventure. As they decipher the clues, they encounter a mysterious man in a grey hat who seems to be following them. Their journey is full of excitement, history, and the magic of Christmas Eve in Mexico City.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep01.mp3" length="3227524" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-1</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>00:01:41</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Masked Messenger</title>
+      <description>Join Vera and Nina as they uncover the mystery of the feathered serpent key at Arena México on Christmas Day. Follow their adventures through lucha libre matches and hidden clues, all while keeping an eye on the man in the grey hat.</description>
+      <content:encoded>Join Vera and Nina as they uncover the mystery of the feathered serpent key at Arena México on Christmas Day. Follow their adventures through lucha libre matches and hidden clues, all while keeping an eye on the man in the grey hat.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep02.mp3" length="6151567" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:01:00 +0000</pubDate>
+      <itunes:duration>00:03:12</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Painter&apos;s Mirror</title>
+      <description>Follow Vera and Nina as they explore the historic Casa Azul and the canals of Xochimilco, searching for clues to unlock the mystery of the feathered serpent key. This chapter in their adventure takes them through the vibrant streets of Coyoacán, where they must solve riddles and face unexpected twists.</description>
+      <content:encoded>Follow Vera and Nina as they explore the historic Casa Azul and the canals of Xochimilco, searching for clues to unlock the mystery of the feathered serpent key. This chapter in their adventure takes them through the vibrant streets of Coyoacán, where they must solve riddles and face unexpected twists.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep03.mp3" length="7413804" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-3</guid>
+      <pubDate>Thu, 24 Dec 2026 12:02:00 +0000</pubDate>
+      <itunes:duration>00:03:52</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Deer Dancer</title>
+      <description>Follow Vera and Nina as they uncover clues in Mexico City, leading them to Teotihuacan, in this thrilling chapter of their adventure. Set against the backdrop of Chapultepec Castle and a traditional dance, the mystery deepens as the man in the grey hat continues to observe. Will they solve the puzzle before it&apos;s too late?</description>
+      <content:encoded>Follow Vera and Nina as they uncover clues in Mexico City, leading them to Teotihuacan, in this thrilling chapter of their adventure. Set against the backdrop of Chapultepec Castle and a traditional dance, the mystery deepens as the man in the grey hat continues to observe. Will they solve the puzzle before it&apos;s too late?</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep04.mp3" length="4126137" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-4</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:00 +0000</pubDate>
+      <itunes:duration>00:02:09</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Where the Gods Were Born</title>
+      <description>In this chapter of &apos;The Feathered Serpent Key&apos;, Nina and Vera explore Teotihuacán, following the mystery of the jade key. As they decipher clues at the Temple of the Feathered Serpent, they encounter a mysterious man in a grey hat, setting up a thrilling adventure in the ancient city.</description>
+      <content:encoded>In this chapter of &apos;The Feathered Serpent Key&apos;, Nina and Vera explore Teotihuacán, following the mystery of the jade key. As they decipher clues at the Temple of the Feathered Serpent, they encounter a mysterious man in a grey hat, setting up a thrilling adventure in the ancient city.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep05.mp3" length="4314218" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-5</guid>
+      <pubDate>Thu, 24 Dec 2026 12:04:00 +0000</pubDate>
+      <itunes:duration>00:02:15</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Missing Mask</title>
+      <description>Join Vera and Nina as they solve the mystery of the Feathered Serpent Key at the National Museum of Anthropology. Follow them through the clues, ancient treasures, and the enigmatic man in the grey hat as they uncover the secrets of Mexico City&apos;s past.</description>
+      <content:encoded>Join Vera and Nina as they solve the mystery of the Feathered Serpent Key at the National Museum of Anthropology. Follow them through the clues, ancient treasures, and the enigmatic man in the grey hat as they uncover the secrets of Mexico City&apos;s past.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep06.mp3" length="6988321" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-6</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:00 +0000</pubDate>
+      <itunes:duration>00:03:38</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Serpent Sleeps</title>
+      <description>In this thrilling episode of The Feathered Serpent Key, sisters Vera and Nina follow a jade key through Mexico City&apos;s history, uncovering secrets at the Templo Mayor and the Zócalo. Their adventure leads them to a surprising resolution and new friends. Perfect for a family listen on the go.</description>
+      <content:encoded>In this thrilling episode of The Feathered Serpent Key, sisters Vera and Nina follow a jade key through Mexico City&apos;s history, uncovering secrets at the Templo Mayor and the Zócalo. Their adventure leads them to a surprising resolution and new friends. Perfect for a family listen on the go.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep07.mp3" length="5916674" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-7</guid>
+      <pubDate>Thu, 24 Dec 2026 12:06:00 +0000</pubDate>
+      <itunes:duration>00:03:05</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

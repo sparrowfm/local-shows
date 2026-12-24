@@ -39,16 +39,17 @@ const shows=[
  ['feathered-serpent-key','The Feathered Serpent Key','A seven-chapter family mystery. Two sisters follow clues hidden around Mexico City, with a man in a grey hat on the same trail.'],
  ['hazard-line','The Hazard Line','A quiet anthology of uncanny stories set in ordinary places, each ending with a twist.']];
 const apps=[
- ['Apple Podcasts',u=>'podcast://'+u+'?v=2'],
+ ['Apple Podcasts',u=>'podcast://'+u],
  ['Overcast',u=>'overcast://x-callback-url/add?url='+encodeURIComponent('https://'+u)],
  ['Pocket Casts',u=>'pktc://subscribe/'+u],
  ['Downcast',u=>'downcast://'+u],
  ['Castro',u=>'castros://subscribe/'+u],
  ['Podcast Addict',u=>'podcastaddict://'+u],
  ['AntennaPod',u=>'https://antennapod.org/deeplink/subscribe?url='+encodeURIComponent('https://'+u)]];
+const feedName={'feathered-serpent-key':'feathered-serpent','hazard-line':'the-hazard-line'};
 const el=document.getElementById('shows');
 for(const [slug,title,desc] of shows){
- const u=base+slug+'.xml', d=document.createElement('div'); d.className='show';
+ const u=base+(feedName[slug]||slug)+'.xml', d=document.createElement('div'); d.className='show';
  d.innerHTML=`<img src="${slug}/cover.jpg" alt=""><div><h2>${title}</h2><p>${desc}</p><div class="btns">`+
   apps.map(([n,f])=>`<a href="${f(u)}">${n}</a>`).join('')+
   `<button data-u="https://${u}">Copy feed link</button></div></div>`;
