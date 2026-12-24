@@ -28,7 +28,7 @@
       <itunes:author>Made with Attune</itunes:author>
       <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep01.mp3" length="4498119" type="audio/mpeg"/>
       <guid isPermaLink="false">hazard-line-1</guid>
-      <pubDate>Wed, 23 Dec 2026 08:02:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:04:00 +0000</pubDate>
       <itunes:duration>00:04:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
@@ -42,8 +42,36 @@
       <itunes:author>Made with Attune</itunes:author>
       <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep02.mp3" length="4103148" type="audio/mpeg"/>
       <guid isPermaLink="false">hazard-line-2</guid>
-      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:03:00 +0000</pubDate>
       <itunes:duration>00:04:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The supermarket self-checkout that thanks her by a name she never told it</title>
+      <description>Amara, a mother struggling to make ends meet, discovers a troubling mystery in a quiet supermarket. As she investigates, the line between reality and paranoia begins to blur.</description>
+      <content:encoded>Amara, a mother struggling to make ends meet, discovers a troubling mystery in a quiet supermarket. As she investigates, the line between reality and paranoia begins to blur.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep03.mp3" length="4397391" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:02:00 +0000</pubDate>
+      <itunes:duration>00:04:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The parking garage level where every car is the same make, model and color as his</title>
+      <description>In the quiet of a three forty-seven morning, Amir discovers the uncanny truth about his daily routine in this eerie and suspenseful podcast episode.</description>
+      <content:encoded>In the quiet of a three forty-seven morning, Amir discovers the uncanny truth about his daily routine in this eerie and suspenseful podcast episode.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/hazard-line/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/hazard-line/ep04.mp3" length="4944082" type="audio/mpeg"/>
+      <guid isPermaLink="false">hazard-line-4</guid>
+      <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
+      <itunes:duration>00:05:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/hazard-line/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
