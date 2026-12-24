@@ -13,7 +13,8 @@
     <itunes:owner>
       <itunes:name>Made with Attune</itunes:name>
     </itunes:owner>
-    <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/art.jpg"/>
+    <image><url>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg</url><title>Mexico City Uncovered: The Stories Behind the Sights</title><link>https://sparrowfm.github.io/local-shows/</link></image>
+    <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Places &amp; Travel"/>
     </itunes:category>
@@ -30,6 +31,7 @@
       <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
       <itunes:duration>00:01:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
