@@ -6,9 +6,13 @@
   <channel>
     <title>Mexico City Uncovered: The Stories Behind the Sights</title>
     <description>Discover the hidden gems and captivating stories of Mexico City in 17 engaging episodes. From the vibrant neighborhoods to iconic landmarks and beyond, join us on a journey through the heart of this dynamic city, perfect for both visitors and locals.</description>
+    <copyright>© 2026 Made with Attune</copyright>
     <link>https://sparrowfm.github.io/local-shows/</link>
     <language>en</language>
     <itunes:author>Made with Attune</itunes:author>
+    <itunes:owner>
+      <itunes:name>Made with Attune</itunes:name>
+    </itunes:owner>
     <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/art.jpg"/>
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Places &amp; Travel"/>
@@ -18,11 +22,13 @@
     <item>
       <title>Echoes of Condesa</title>
       <description>Explore the history and charm of Condesa, Mexico City&apos;s most vibrant neighborhood, from its origins as a grand racetrack to its current status as a cultural hub.</description>
+      <content:encoded>Explore the history and charm of Condesa, Mexico City&apos;s most vibrant neighborhood, from its origins as a grand racetrack to its current status as a cultural hub.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
       <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep01.mp3" length="2832971" type="audio/mpeg"/>
       <guid isPermaLink="false">mexico-city-uncovered-1</guid>
       <pubDate>Wed, 23 Dec 2026 08:01:00 +0000</pubDate>
       <itunes:duration>00:01:28</itunes:duration>
-      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
