@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>The Feathered Serpent Key</title>
+    <description>Embark on a thrilling family mystery in Mexico City with &quot;The Feathered Serpent Key.&quot; Follow sisters Vera and Nina as they uncover clues hidden in real city locations, aided by their new friend Lupita, while a mysterious man in a grey hat follows the same trail, in this engaging seven-chapter adventure.</description>
+    <copyright>© 2026 Made with Attune</copyright>
+    <link>https://sparrowfm.github.io/local-shows/</link>
+    <language>en</language>
+    <itunes:author>Made with Attune</itunes:author>
+    <itunes:owner>
+      <itunes:name>Made with Attune</itunes:name>
+    </itunes:owner>
+    <image><url>https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg</url><title>The Feathered Serpent Key</title><link>https://sparrowfm.github.io/local-shows/</link></image>
+    <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Stories for Kids"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Chapter 1: Chapter 1 of 7: The Key in the Planter</title>
+      <description>Vera and Nina, on their first night in Mexico City, find a mysterious key in Parque México, leading them on a thrilling adventure. As they decipher the clues, they encounter a mysterious man in a grey hat who seems to be following them. Their journey is full of excitement, history, and the magic of Christmas Eve in Mexico City.</description>
+      <content:encoded>Vera and Nina, on their first night in Mexico City, find a mysterious key in Parque México, leading them on a thrilling adventure. As they decipher the clues, they encounter a mysterious man in a grey hat who seems to be following them. Their journey is full of excitement, history, and the magic of Christmas Eve in Mexico City.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/feathered-serpent-key/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/feathered-serpent-key/ep01.mp3" length="3227524" type="audio/mpeg"/>
+      <guid isPermaLink="false">feathered-serpent-key-1</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>00:01:41</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/feathered-serpent-key/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
