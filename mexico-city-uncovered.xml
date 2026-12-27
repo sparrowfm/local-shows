@@ -22,153 +22,153 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Echoes of Condesa</title>
-      <description>Explore the history and charm of Condesa, Mexico City&apos;s most vibrant neighborhood, from its origins as a grand racetrack to its current status as a cultural hub.</description>
-      <content:encoded>Explore the history and charm of Condesa, Mexico City&apos;s most vibrant neighborhood, from its origins as a grand racetrack to its current status as a cultural hub.</content:encoded>
+      <description>Explore the architectural history and urban transformation of Mexico City&apos;s Condesa neighborhood, from its elite racing circuit to an iconic art deco neighborhood.</description>
+      <content:encoded>Explore the architectural history and urban transformation of Mexico City&apos;s Condesa neighborhood, from its elite racing circuit to an iconic art deco neighborhood.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep01.mp3" length="1407311" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-1-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:17:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep01-v3.mp3" length="1407311" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-1-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:43:07 +0000</pubDate>
       <itunes:duration>00:01:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Nochebuena: The Magic of Christmas in Mexico</title>
-      <description>Explore the rich traditions of Christmas in Mexico, from the ancient posadas to the vibrant poinsettias, as the holiday magic comes alive in the bustling streets of Mexico City.</description>
-      <content:encoded>Explore the rich traditions of Christmas in Mexico, from the ancient posadas to the vibrant poinsettias, as the holiday magic comes alive in the bustling streets of Mexico City.</content:encoded>
+      <title>Nochebuena: The Magic of Noche Buena</title>
+      <description>Explore the deep cultural history and vibrant traditions of Mexican Christmas, from the ancient posadas and the beauty of the poinsettia to the vibrant celebrations in the heart of Mexico City.</description>
+      <content:encoded>Explore the deep cultural history and vibrant traditions of Mexican Christmas, from the ancient posadas and the beauty of the poinsettia to the vibrant celebrations in the heart of Mexico City.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep02.mp3" length="1740425" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-2-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:16:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep02-v3.mp3" length="1740425" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-2-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:42:07 +0000</pubDate>
       <itunes:duration>00:01:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Echoes at the Zócalo</title>
-      <description>Explore the history and current life of the Zócalo in Mexico City, from the Spanish conquest to modern-day festivities, and uncover the stories that lie beneath this iconic square.</description>
-      <content:encoded>Explore the history and current life of the Zócalo in Mexico City, from the Spanish conquest to modern-day festivities, and uncover the stories that lie beneath this iconic square.</content:encoded>
+      <title>The Zócalo: The Echoes of Tenochtitlan</title>
+      <description>Travel back in time to the heart of the Spanish-ruled Mexico City. Explore the layers of history, architectural marvels, and hidden secrets buried beneath the surface of the Zócalo.</description>
+      <content:encoded>Travel back in time to the heart of the Spanish-ruled Mexico City. Explore the layers of history, architectural marvels, and hidden secrets buried beneath the surface of the Zócalo.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep03.mp3" length="1661848" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-3-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:15:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep03-v3.mp3" length="1661848" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-3-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:41:07 +0000</pubDate>
       <itunes:duration>00:01:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>The Legacy of Lucha Libre</title>
-      <description>Explore the rich history and enduring legacy of lucha libre in Mexico City, from its founding in 1933 to the legendary figures like El Santo, and experience the vibrant atmosphere of Arena México.</description>
-      <content:encoded>Explore the rich history and enduring legacy of lucha libre in Mexico City, from its founding in 1933 to the legendary figures like El Santo, and experience the vibrant atmosphere of Arena México.</content:encoded>
+      <title>The Mask of Lucha Libre</title>
+      <description>Explore the legendary history of Lucha Libre, from the foundation of sports entertainment in the world&apos;s oldest wrestling promotion to the iconic legacy of El Santo.</description>
+      <content:encoded>Explore the legendary history of Lucha Libre, from the foundation of sports entertainment in the world&apos;s oldest wrestling promotion to the iconic legacy of El Santo.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep04.mp3" length="1944389" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-4-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:14:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep04-v3.mp3" length="1944389" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-4-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:40:07 +0000</pubDate>
       <itunes:duration>00:02:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Chapultepec Castle: A Tale of Heroism and History</title>
-      <description>Explore the historical significance of Chapultepec Castle and the Niños Héroes, where young Mexican cadets made their final stand against invaders in 1847. Discover the park&apos;s stories and the legacy of bravery that still resonates today.</description>
-      <content:encoded>Explore the historical significance of Chapultepec Castle and the Niños Héroes, where young Mexican cadets made their final stand against invaders in 1847. Discover the park&apos;s stories and the legacy of bravery that still resonates today.</content:encoded>
+      <title>The Heroes of Chapultepec</title>
+      <description>Discover the tragic and heroic history of the Niños Héroos and explore the rest of the city of Mexico-City&apos;s history-rich Chapultepec Park.</description>
+      <content:encoded>Discover the tragic and heroic history of the Niños Héroos and explore the rest of the city of Mexico-City&apos;s history-rich Chapultepec Park.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep05.mp3" length="1528937" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-5-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:13:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep05-v3.mp3" length="1528937" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-5-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:39:07 +0000</pubDate>
       <itunes:duration>00:01:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Frida Kahlo&apos;s La Casa Azul</title>
-      <description>Explore the life and legacy of Frida Kahlo at La Casa Azul, her former home and now a museum dedicated to her art and personal history in Coyoacán, Mexico.</description>
-      <content:encoded>Explore the life and legacy of Frida Kahlo at La Casa Azul, her former home and now a museum dedicated to her art and personal history in Coyoacán, Mexico.</content:encoded>
+      <title>Casa Azul: The Blue House</title>
+      <description>Journey to the heart of La Casa Azul to explore the life and art of Frida Kahlo- discover how a tragic accident turned into a journey of creative triumph.</description>
+      <content:encoded>Journey to the heart of La Casa Azul to explore the life and art of Frida Kahlo- discover how a tragic accident turned into a journey of creative triumph.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep06.mp3" length="1448271" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-6-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:12:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep06-v3.mp3" length="1448271" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-6-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:38:07 +0000</pubDate>
       <itunes:duration>00:01:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Wandering Coyoacán</title>
-      <description>Explore the rich history and vibrant culture of Coyoacán, the place where empires meet artists, and where the past and present intertwine in Mexico City.</description>
-      <content:encoded>Explore the rich history and vibrant culture of Coyoacán, the place where empires meet artists, and where the past and present intertwine in Mexico City.</content:encoded>
+      <title>The Echoes of Coyoacán</title>
+      <description>Explore the rich history and artistic legacy of Coyoacán, from the Spanish conquest to the home of Frida Kahlo.</description>
+      <content:encoded>Explore the rich history and artistic legacy of Coyoacán, from the Spanish conquest to the home of Frida Kahlo.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep07.mp3" length="2138322" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-7-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:11:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep07-v3.mp3" length="2138322" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-7-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:37:07 +0000</pubDate>
       <itunes:duration>00:02:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Xochimilco: The Heart of Aztec History</title>
-      <description>Discover the ancient and vibrant history of Xochimilco, a UNESCO World Heritage Site in Mexico, as you navigate its canals on a traditional trajinera and explore its rich cultural heritage.</description>
-      <content:encoded>Discover the ancient and vibrant history of Xochimilco, a UNESCO World Heritage Site in Mexico, as you navigate its canals on a traditional trajinera and explore its rich cultural heritage.</content:encoded>
+      <title>The Floating Gardens of Xochimilco</title>
+      <description>Embark on a journey through the ancient floating gardens of Xochimilco, from its vibrant agricultural history to the enchanted Island of the Dolls.</description>
+      <content:encoded>Embark on a journey through the ancient floating gardens of Xochimilco, from its vibrant agricultural history to the enchanted Island of the Dolls.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep08.mp3" length="2566312" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-8-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:10:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep08-v3.mp3" length="2566312" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-8-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:36:07 +0000</pubDate>
       <itunes:duration>00:02:40</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Echoes of the Earthquake: Colonia Roma&apos;s Resilience</title>
-      <description>Explore the history and resilience of Colonia Roma, a neighborhood in Mexico City that survived the 1985 earthquake and thrives today.</description>
-      <content:encoded>Explore the history and resilience of Colonia Roma, a neighborhood in Mexico City that survived the 1985 earthquake and thrives today.</content:encoded>
+      <title>The Resilience of Roma Norte</title>
+      <description>Explore the resilience and architectural history of Mexico City&apos;s Colonia Roma, a neighborhood that rose from the devastation of the 1985 earthquake.</description>
+      <content:encoded>Explore the resilience and architectural history of Mexico City&apos;s Colonia Roma, a neighborhood that rose from the devastation of the 1985 earthquake.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep09.mp3" length="1456212" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-9-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:09:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep09-v3.mp3" length="1456212" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-9-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:35:07 +0000</pubDate>
       <itunes:duration>00:01:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Ballet Folklórico de México: A Christmas Tradition</title>
-      <description>Discover the history and magic of the Ballet Folklórico de México, as they perform their annual Christmas show at Chapultepec Castle, blending traditional Mexican dances with cultural pride.</description>
-      <content:encoded>Discover the history and magic of the Ballet Folklórico de México, as they perform their annual Christmas show at Chapultepec Castle, blending traditional Mexican dances with cultural pride.</content:encoded>
+      <title>Ballet Folklórico: The Rhythm of Tradition</title>
+      <description>Discover the origins and cultural significance of the restorer-led, a tribute to the user&apos;s culture and art of dance.</description>
+      <content:encoded>Discover the origins and cultural significance of the restorer-led, a tribute to the user&apos;s culture and art of dance.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep10.mp3" length="1322883" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-10-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:08:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep10-v3.mp3" length="1322883" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-10-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:34:07 +0000</pubDate>
       <itunes:duration>00:01:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Teotihuacán&apos;s Hidden Passage</title>
-      <description>Explore the mysteries of Teotihuacán, an ancient city that was once a bustling metropolis in Mexico, and learn about a groundbreaking discovery that revealed hidden tunnels beneath its ruins.</description>
-      <content:encoded>Explore the mysteries of Teotihuacán, an ancient city that was once a bustling metropolis in Mexico, and learn about a groundbreaking discovery that revealed hidden tunnels beneath its ruins.</content:encoded>
+      <title>The Hidden Pulse of Teotihuacán</title>
+      <description>Explore the buried secrets of Teotihuacán, a city of gods and a mysterious sealed tunnel, and discover a new way to experience the ancient world.</description>
+      <content:encoded>Explore the buried secrets of Teotihuacán, a city of gods and a mysterious sealed tunnel, and discover a new way to experience the ancient world.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep11.mp3" length="1639278" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-11-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:07:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep11-v3.mp3" length="1639278" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-11-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:33:07 +0000</pubDate>
       <itunes:duration>00:01:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
@@ -176,13 +176,13 @@
     </item>
     <item>
       <title>The Magic of Polanco</title>
-      <description>Explore the historic and modern magic of Polanco, Mexico City, through the eyes of a family on a holiday adventure, as they uncover the stories behind its streets and museums.</description>
-      <content:encoded>Explore the historic and modern magic of Polanco, Mexico City, through the eyes of a family on a holiday adventure, as they uncover the stories behind its streets and museums.</content:encoded>
+      <description>Explore the history and holiday magic of Polanco, a prestigious neighborhood in Mexico City, from its literary roots to the modern marvel of the Museo Soumaya.</description>
+      <content:encoded>Explore the history and holiday magic of Polanco, a prestigious neighborhood in Mexico City, from its literary roots to the modern marvel of the Museo Soumaya.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep12.mp3" length="1643040" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-12-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:06:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep12-v3.mp3" length="1643040" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-12-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:32:07 +0000</pubDate>
       <itunes:duration>00:01:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
@@ -194,65 +194,65 @@
       <content:encoded>Uncover the mystery of stolen treasures at Mexico City&apos;s National Museum of Anthropology and explore the rich history of the region. A thrilling journey through time and discovery.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep13.mp3" length="1887128" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-13-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:05:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep13-v3.mp3" length="1887128" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-13-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:31:07 +0000</pubDate>
       <itunes:duration>00:01:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Discovering the Templo Mayor</title>
-      <description>Join us as we explore the uncovering of the Templo Mayor in 1978 and learn about the significance of this ancient Aztec temple in the heart of Mexico City.</description>
-      <content:encoded>Join us as we explore the uncovering of the Templo Mayor in 1978 and learn about the significance of this ancient Aztec temple in the heart of Mexico City.</content:encoded>
+      <title>Templo Mayor: The Hidden Heart of Tenochtitlan</title>
+      <description>Discover the archaeological miracle of the Templo Mayor, unearthed beneath the streets of Mexico City.</description>
+      <content:encoded>Discover the archaeological miracle of the Templo Mayor, unearthed beneath the streets of Mexico City.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep14.mp3" length="1747948" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-14-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:04:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep14-v3.mp3" length="1747948" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-14-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:30:07 +0000</pubDate>
       <itunes:duration>00:01:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Centro Histórico: Exploring the Historic Center of Mexico City</title>
-      <description>Take a walk through the historic center of Mexico City with a family discovering the city&apos;s rich history and stunning architecture.</description>
-      <content:encoded>Take a walk through the historic center of Mexico City with a family discovering the city&apos;s rich history and stunning architecture.</content:encoded>
+      <title>Centro Histórico: Mexico City&apos;s Golden Echoes</title>
+      <description>Journey through the architectural wonders of Mexico City&apos;s historic center, from golden staircases to a luxury stained-glass ceiling.</description>
+      <content:encoded>Journey through the architectural wonders of Mexico City&apos;s historic center, from golden staircases to a luxury stained-glass ceiling.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep15.mp3" length="1513891" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-15-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:03:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep15-v3.mp3" length="1513891" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-15-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:29:07 +0000</pubDate>
       <itunes:duration>00:01:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Bellas Artes: The Birth of a Controversial Mural</title>
-      <description>Explore the powerful mural &apos;Man, Controller of the Universe&apos; by Diego Rivera at the Palacio de Bellas Artes in Mexico City, a symbol of cultural heritage and freedom of expression.</description>
-      <content:encoded>Explore the powerful mural &apos;Man, Controller of the Universe&apos; by Diego Rivera at the Palacio de Bellas Artes in Mexico City, a symbol of cultural heritage and freedom of expression.</content:encoded>
+      <title>Bellas Artes: Artistic Revolution</title>
+      <description>Explore the historical significance of Diego Rivera&apos;s mural &apos;Man, Controller of the Universe&apos; and the cultural legacy of the Palacio de Bellas Artes.</description>
+      <content:encoded>Explore the historical significance of Diego Rivera&apos;s mural &apos;Man, Controller of the Universe&apos; and the cultural legacy of the Palacio de Bellas Artes.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep16.mp3" length="1489231" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-16-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:02:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep16-v3.mp3" length="1489231" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-16-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:28:07 +0000</pubDate>
       <itunes:duration>00:01:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Reforma: The Angel of Independence: Mexico City&apos;s Resilient Monument</title>
-      <description>Explore the story of the Angel of Independence in Mexico City, a monument that has stood the test of time and earthquakes, symbolizing the city&apos;s resilience and history.</description>
-      <content:encoded>Explore the story of the Angel of Independence in Mexico City, a monument that has stood the test of time and earthquakes, symbolizing the city&apos;s resilience and history.</content:encoded>
+      <title>Reforma: The Angel of Independence</title>
+      <description>Explore the dramatic history of the Angel of Independence in Mexico City, from its imperial origins to its survival through the great earthquake of 1957.</description>
+      <content:encoded>Explore the dramatic history of the Angel of Independence in Mexico City, from its imperial origins to its survival through the great earthquake of 1957.</content:encoded>
       <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
       <itunes:author>Made with Attune</itunes:author>
-      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep17.mp3" length="1747530" type="audio/mpeg"/>
-      <guid isPermaLink="false">mexico-city-uncovered-17-v2</guid>
-      <pubDate>Thu, 24 Dec 2026 12:01:00 +0000</pubDate>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep17-v3.mp3" length="1747530" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-17-v3</guid>
+      <pubDate>Sun, 27 Dec 2026 23:27:07 +0000</pubDate>
       <itunes:duration>00:01:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
