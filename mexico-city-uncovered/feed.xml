@@ -328,5 +328,19 @@
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>The Echoes of Tlatelolco</title>
+      <description>Explore the layers of history and cultural collision in the heart of Tlatelolco, from the Aztec empire to the modern era.</description>
+      <content:encoded>Explore the layers of history and cultural collision in the heart of Tlatelolco, from the Aztec empire to the modern era.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep23-v3.mp3" length="2303834" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-23-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 05:23:54 +0000</pubDate>
+      <itunes:duration>00:02:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
