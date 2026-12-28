@@ -258,5 +258,75 @@
       <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Teotihuacán: The Hidden Neighborhoods</title>
+      <description>Uncover the hidden, human stories buried within the monumental architecture of Teotihuacán. From the vibrant neighborhoods of migrants and a sprawling empire, to the practicalities of your next visit.</description>
+      <content:encoded>Uncover the hidden, human stories buried within the monumental architecture of Teotihuacán. From the vibrant neighborhoods of migrants and a sprawling empire, to the practicalities of your next visit.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep18-v3.mp3" length="1757561" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-18-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 04:48:48 +0000</pubDate>
+      <itunes:duration>00:01:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Teotihuacán: The Hidden Chambers of the Pyramid of the Sun</title>
+      <description>Uncover the hidden chambers of the Great Pyramid of the Sun and the secrets of ancient Teotihuacán.</description>
+      <content:encoded>Uncover the hidden chambers of the Great Pyramid of the Sun and the secrets of ancient Teotihuacán.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep19-v3.mp3" length="2243647" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-19-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 04:47:48 +0000</pubDate>
+      <itunes:duration>00:02:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Teotihuacán: The Avenue of the Dead and the Pyramid of the Moon</title>
+      <description>Uncover the hidden history and architectural marvels of Teotihuacán, from the ancient Avenue of the Dead to the secret layers of the Pyramid of the Moon.</description>
+      <content:encoded>Uncover the hidden history and architectural marvels of Teotihuacán, from the ancient Avenue of the Dead to the secret layers of the Pyramid of the Moon.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep20-v3.mp3" length="2575925" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-20-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 04:46:48 +0000</pubDate>
+      <itunes:duration>00:02:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Teotihuacán: The Hidden Vaults of the Feathered Serpent</title>
+      <description>Explore the hidden tunnels and ritualistic sacrifices of Teotihuacán, a city where the gods were created.</description>
+      <content:encoded>Explore the hidden tunnels and ritualistic sacrifices of Teotihuacán, a city where the gods were created.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep21-v3.mp3" length="2623154" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-21-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 04:45:48 +0000</pubDate>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Teotihuacán: The Ashes</title>
+      <description>Explore the mysterious destruction of Teotihuacán and how its ruins became a sacred site for the Aztecs.</description>
+      <content:encoded>Explore the mysterious destruction of Teotihuacán and how its ruins became a sacred site for the Aztecs.</content:encoded>
+      <link>https://sparrowfm.github.io/local-shows/mexico-city-uncovered/</link>
+      <itunes:author>Made with Attune</itunes:author>
+      <enclosure url="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/ep22-v3.mp3" length="2257858" type="audio/mpeg"/>
+      <guid isPermaLink="false">mexico-city-uncovered-22-v3</guid>
+      <pubDate>Mon, 28 Dec 2026 04:44:48 +0000</pubDate>
+      <itunes:duration>00:02:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://sparrowfm.github.io/local-shows/mexico-city-uncovered/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
